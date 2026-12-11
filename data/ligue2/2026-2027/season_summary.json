@@ -6,22 +6,22 @@
   "manager": "Vincent Hognon",
   "stadium": "Stade Auguste-Bonal (Montbéliard, 20 005 places)",
   "season_start_date": "2026-08-08",
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-11",
   "matchdays_played": 14,
   "fcsm_current_rank": 16,
   "fcsm_current_points": 12,
   "fcsm_record": "2V-6N-6D (10-18, -8)",
   "fcsm_form": "N-V-N-N-V-N-N-D-D-D-D-D-N",
   "key_facts": [
-    "Le FCSM est 16e de Ligue 2 après la J14 : 12 pts (2V-6N-6D, 10-18, -8). Ce point à Dijon lui fait gagner une place : il n'est plus relégable direct mais barragiste (16e), Clermont (17e, 11 pts) et Grenoble (18e, 11 pts) occupant les deux places de relégation.",
-    "J14 (04/12/2026) : Dijon 0-0 FCSM au Stade Gaston-Gérard (arbitre Thomas Vincent). Match fermé, sans occasion nette ; cartons jaunes sochaliens pour N'Gatta (37e) et Vitelli (86e). Ce nul met fin à cinq défaites consécutives.",
-    "Toujours pas de victoire depuis le 12/09/2026 (1-0 vs Nantes, J6) : dix matches de championnat sans succès, mais 3 nuls pris sur les 4 derniers déplacements.",
-    "Autres résultats de la J14 (vendredi 04/12) : Clermont 0-3 Metz, Montpellier 1-1 Nantes, Annecy 3-3 Laval, Boulogne 4-3 Pau, Grenoble 1-2 Guingamp. Six clubs n'ont pas encore joué (ASSE, Nancy, Reims, Red Star, Dunkerque, Rodez) : le classement LFP est partiel.",
-    "Classement : Saint-Étienne 31 pts, Nancy 28, Montpellier 25, Metz 23, Reims 21 ; Pau, Annecy et Red Star à 20. Dijon 9e à 19.",
-    "Benjamin Gomel reste meilleur buteur du club (3 buts) ; Deedson Louicius 2, puis six joueurs à 1. Le FCSM n'a marqué que 10 buts en 14 matches (18e attaque).",
-    "Coupe de France : 8e tour passé à Saint-Dié Kellermann (R1) le 29/11 (0-0, 3-1 aux tirs au but). 32es de finale : Paris FC (L1) - FCSM, dimanche 20/12/2026 à 14h45, à Paris.",
-    "Programmation : la J15 (FCSM - Montpellier) est fixée au lundi 14/12/2026 à 20h45 au Stade Bonal.",
-    "Objectif saison : maintien. Le club est barragiste à un point de Clermont et deux de Grenoble avant la réception de Montpellier."
+    "Le FCSM est 16e de Ligue 2 après la J14 (12 pts, 2V-6N-6D, 10-18, -8) : barragiste, à égalité de points avec Clermont (17e, -9) et un point devant Grenoble (18e, 11 pts).",
+    "J14 : Dijon 0-0 FCSM le 04/12 à Gaston-Gérard, puis les matches décalés du 05-07/12 (ASSE 0-0 Nancy, Red Star 2-3 Dunkerque, Rodez 0-1 Reims) ont complété la journée.",
+    "Dix matches de championnat sans victoire depuis le 1-0 contre Nantes le 12/09 (J6), mais trois nuls pris sur les quatre derniers déplacements.",
+    "J15 (11/12) : Boulogne 3-2 Rodez, Guingamp 0-1 Dijon, Laval 2-4 Dunkerque, Nancy 1-1 Clermont, Nantes 2-2 Annecy. Pau-ASSE, Red Star-Grenoble et Metz-Reims se jouent le 12/12.",
+    "Le FCSM reçoit Montpellier le lundi 14/12 à 20h45 à Bonal (J15), dernier match de 2026 en championnat.",
+    "Classement : Saint-Étienne 32 pts, Nancy 30, Montpellier 25, Reims 24, Dunkerque 24, Metz 23, Dijon 22, Annecy 21.",
+    "Benjamin Gomel reste meilleur buteur du club (3 buts) ; Deedson Louicius 2, puis cinq joueurs à 1. Le FCSM n'a marqué que 10 buts en 14 matches (18e attaque).",
+    "Coupe de France : 32es de finale, Paris FC (L1) - FCSM, dimanche 20/12/2026 à 14h45 (8e tour passé à Saint-Dié Kellermann, 0-0, 3-1 aux t.a.b. le 29/11).",
+    "Objectif saison : maintien. La réception de Montpellier (3e) lance une série de trois matches contre le haut de tableau."
   ],
   "scoring_leaders_fcsm_l2": [
     {
@@ -67,21 +67,7 @@
       "opponent": "Montpellier",
       "venue": "domicile",
       "stadium": "Stade Auguste-Bonal",
-      "note": "Lundi 14/12/2026 à 20h45"
-    },
-    {
-      "matchday": 16,
-      "date": "2027-01-02",
-      "opponent": "Grenoble",
-      "venue": "extérieur",
-      "stadium": "Stade des Alpes"
-    },
-    {
-      "matchday": 17,
-      "date": "2027-01-15",
-      "opponent": "Rodez",
-      "venue": "domicile",
-      "stadium": "Stade Auguste-Bonal"
+      "note": "Lundi 14/12/2026 à 20h45 — dernier match de 2026"
     },
     {
       "matchday": null,
@@ -90,6 +76,21 @@
       "venue": "extérieur",
       "stadium": "Stade Charléty",
       "note": "Coupe de France, 32es de finale, 14h45"
+    },
+    {
+      "matchday": 16,
+      "date": "2027-01-02",
+      "opponent": "Grenoble",
+      "venue": "extérieur",
+      "stadium": "Stade des Alpes",
+      "note": "Reprise après la trêve"
+    },
+    {
+      "matchday": 17,
+      "date": "2027-01-15",
+      "opponent": "Rodez",
+      "venue": "domicile",
+      "stadium": "Stade Auguste-Bonal"
     }
   ],
   "season_horizon": "Saison 2026-2027 en cours (34 journées, fin prévue 22/05/2027). Trêve hivernale après J15 (11/12/2026), reprise le 02/01/2027. FCSM vise le maintien, objectif réaliste top 10.",
@@ -113,5 +114,5 @@
       "Le Mans"
     ]
   },
-  "source": "LFP / ligue1.com (classement Ligue 2 BKT et résultats de la J14, relevés le 04/12/2026 à 23h) + FC Sochaux-Montbéliard (feuille de match officielle Dijon-Sochaux : 0-0, arbitre, cartons, compositions ; site officiel pour le prochain match) + ici.fr / L'Est Républicain / beIN SPORTS (confirmation du 0-0) + ligue1.com (programme des 32es : Paris FC - Sochaux, 20/12 à 14h45) — vérifié 2026-12-04 23h"
+  "source": "Foot National (classement et résultats Ligue 2, relevé 11/12/2026 23h) + Le Dauphiné Libéré / Eurosport / Peuple-Vert (résultats J14) + FC Sochaux-Montbéliard (programme, 32es de Coupe de France) — vérifié 2026-12-11"
 }

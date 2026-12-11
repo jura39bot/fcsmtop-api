@@ -160,11 +160,11 @@ fcsmtop-api/
 │   │   ├── scorers.json     # Top buteurs FCSM + National
 │   │   ├── standings.json   # Classement final 18 clubs (Dijon 1er, FCSM 2e)
 │   │   └── season_summary.json  # Bilan, manager Hognon, trophées, promotion
-│   └── ligue2/2026-2027/    # Saison L2 en cours (J14 en cours)
-│       ├── matches.csv      # 34 journées, FCSM J1-J14 joués
+│   └── ligue2/2026-2027/    # Saison L2 en cours (J14 terminée, J15 en cours)
+│       ├── matches.csv      # 34 journées, FCSM J1-J14 joués (J15 le 14/12)
 │       ├── players.json     # Effectif FCSM L2 (recrues : Clairicia)
 │       ├── scorers.json     # Top buteurs L2 + FCSM scorers
-│       ├── standings.json   # Classement J14 (partiel : 12 clubs à 14 matches)
+│       ├── standings.json   # Classement après J14 complète + multiplex J15 du 11/12
 │       └── season_summary.json  # Contexte L2, manager, calendrier, format
 ├── docker-compose.yml   # PostgreSQL 16 + API
 ├── Dockerfile
