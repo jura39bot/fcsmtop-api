@@ -11,7 +11,7 @@ API REST (FastAPI) + CLI (Typer/Rich) + Dashboard web (Chart.js).
 | Saison | Compétition | Statut | Dossier de données |
 |--------|-------------|--------|--------------------|
 | 2025-2026 | Championnat National | ✅ terminée (FCSM promu L2) | `data/national/2025-2026/` |
-| 2026-2027 | Ligue 2 BKT | 🟡 en cours (J14 — FCSM 16e, barragiste) | `data/ligue2/2026-2027/` |
+| 2026-2027 | Ligue 2 BKT | 🟡 en cours (J15 terminée — FCSM 15e à la trêve) | `data/ligue2/2026-2027/` |
 
 ---
 
@@ -160,11 +160,11 @@ fcsmtop-api/
 │   │   ├── scorers.json     # Top buteurs FCSM + National
 │   │   ├── standings.json   # Classement final 18 clubs (Dijon 1er, FCSM 2e)
 │   │   └── season_summary.json  # Bilan, manager Hognon, trophées, promotion
-│   └── ligue2/2026-2027/    # Saison L2 en cours (J14 terminée, J15 en cours)
-│       ├── matches.csv      # 34 journées, FCSM J1-J14 joués (J15 le 14/12)
+│   └── ligue2/2026-2027/    # Saison L2 en cours (J15 terminée, trêve hivernale)
+│       ├── matches.csv      # 34 journées, FCSM J1-J15 joués (prochain le 02/01/2027)
 │       ├── players.json     # Effectif FCSM L2 (recrues : Clairicia)
 │       ├── scorers.json     # Top buteurs L2 + FCSM scorers
-│       ├── standings.json   # Classement après J14 complète + multiplex J15 du 11/12
+│       ├── standings.json   # Classement après J15 (14/12/2026), FCSM 15e
 │       └── season_summary.json  # Contexte L2, manager, calendrier, format
 ├── docker-compose.yml   # PostgreSQL 16 + API
 ├── Dockerfile
@@ -237,48 +237,48 @@ uvicorn api.main:app --reload
 
 ## 🟡 Saison 2026-2027 — Ligue 2 BKT (en cours)
 
-> **Snapshot au 04/12/2026 (23h)** — J14 en cours (12 clubs ont joué, 6 restent à jouer).
-> FCSM **16e (12 pts, 2V-6N-6D)** — **barragiste**, une place gagnée grâce au 0-0 à Dijon : fin de la série de cinq défaites, mais toujours pas de victoire depuis le 12/09.
-> Leader : Saint-Étienne 31 pts, Nancy 28, Montpellier 25, Metz 23, Reims 21 ; Pau, Annecy et Red Star à 20.
+> **Snapshot au 14/12/2026 (J15 terminée)** — trêve hivernale, reprise le 02/01/2027.
+> FCSM **15e (13 pts, 2V-7N-6D, 10-18)** — **hors de la zone rouge** : 0-0 contre Montpellier à Bonal le 14/12, à égalité de points avec Laval (16e) mais devant à la différence de buts.
+> Leader : Saint-Étienne 33 pts, Nancy 30, Reims 27, Montpellier 26, Dunkerque 24.
 
-### 🏆 Classement (J14, partiel)
+### 🏆 Classement (J15, 14/12/2026)
 
 | Pos | Club | Pts | J | V | N | D | Diff |
-|-----|------|---|---|---|---|------|
-| 1 | AS Saint-Étienne | 31 | 13 | 10 | 1 | 2 | +15 |
-| 2 | AS Nancy Lorraine | 28 | 13 | 9 | 1 | 3 | +9 |
-| 3 | Montpellier HSC | 25 | 14 | 7 | 4 | 3 | +8 |
-| 4 | FC Metz | 23 | 14 | 6 | 5 | 3 | +5 |
-| 5 | Stade de Reims | 21 | 13 | 5 | 6 | 2 | +8 |
-| 6 | Pau FC | 20 | 14 | 6 | 2 | 6 | +1 |
-| 7 | FC Annecy | 20 | 14 | 6 | 2 | 6 | -2 |
-| 8 | Red Star FC | 20 | 13 | 6 | 2 | 5 | -2 |
-| 9 | Dijon FCO | 19 | 14 | 5 | 4 | 5 | +1 |
-| 10 | USL Dunkerque | 18 | 13 | 5 | 3 | 5 | +1 |
-| 11 | En Avant Guingamp | 17 | 14 | 5 | 2 | 7 | -3 |
-| 12 | US Boulogne CO | 16 | 14 | 3 | 7 | 4 | +2 |
-| 13 | FC Nantes | 16 | 14 | 4 | 4 | 6 | -3 |
-| 14 | Rodez Aveyron Football | 16 | 13 | 5 | 1 | 7 | -4 |
-| 15 | Stade Lavallois | 13 | 14 | 3 | 4 | 7 | -8 |
-| 16 | **Sochaux** | 12 | 14 | 2 | 6 | 6 | -8 |
-| 17 | Clermont Foot 63 | 11 | 14 | 1 | 8 | 5 | -9 |
-| 18 | Grenoble Foot 38 | 11 | 14 | 3 | 2 | 9 | -11 |
+|-----|------|---|---|---|---|---|------|
+| 1 | AS Saint-Étienne | 33 | 15 | 10 | 3 | 2 | +15 |
+| 2 | AS Nancy Lorraine | 30 | 15 | 9 | 3 | 3 | +9 |
+| 3 | Stade de Reims | 27 | 15 | 7 | 6 | 2 | +10 |
+| 4 | Montpellier HSC | 26 | 15 | 7 | 5 | 3 | +8 |
+| 5 | USL Dunkerque | 24 | 15 | 7 | 3 | 5 | +4 |
+| 6 | FC Metz | 23 | 15 | 6 | 5 | 4 | +4 |
+| 7 | Red Star FC | 23 | 15 | 7 | 2 | 6 | -2 |
+| 8 | Dijon FCO | 22 | 15 | 6 | 4 | 5 | +2 |
+| 9 | Pau FC | 21 | 15 | 6 | 3 | 6 | +1 |
+| 10 | FC Annecy | 21 | 15 | 6 | 3 | 6 | -2 |
+| 11 | US Boulogne CO | 19 | 15 | 4 | 7 | 4 | +3 |
+| 12 | FC Nantes | 17 | 15 | 4 | 5 | 6 | -3 |
+| 13 | En Avant Guingamp | 17 | 15 | 5 | 2 | 8 | -4 |
+| 14 | Rodez Aveyron Football | 16 | 15 | 5 | 1 | 9 | -6 |
+| 15 | **FC Sochaux-Montbéliard** | **13** | **15** | **2** | **7** | **6** | **-8** |
+| 16 | Stade Lavallois | 13 | 15 | 3 | 4 | 8 | -10 |
+| 17 | Clermont Foot 63 | 12 | 15 | 1 | 9 | 5 | -9 |
+| 18 | Grenoble Foot 38 | 11 | 15 | 3 | 2 | 10 | -12 |
 
-> Classement **partiel** : six clubs n'ont pas encore disputé leur match de la J14 (ASSE, Nancy, Reims, Red Star, Dunkerque, Rodez — samedi 05, dimanche 06 et lundi 07/12). FCSM 16e, donc **barragiste** ; Clermont (17e) et Grenoble (18e) sont relégables.
+> 16e = barrage, 17e et 18e = relégation directe en Ligue 3. FCSM 15e, un point devant Clermont (17e) et deux devant Grenoble (18e).
 > Manager : **Vincent Hognon** (continuité après promotion).
 > Recrue L2 : Mathias Clairicia (ex-Bochum).
-> J14 (04/12) : Annecy 3-3 Laval, Boulogne 4-3 Pau, Clermont 0-3 Metz, Grenoble 1-2 Guingamp, Montpellier 1-1 Nantes et **Dijon 0-0 FCSM**.
+> J15 (11/12) : Boulogne 3-2 Rodez, Guingamp 0-1 Dijon, Laval 2-4 Dunkerque, Nancy 1-1 Clermont, Nantes 2-2 Annecy. (12/12) : Pau 3-3 Saint-Étienne, Red Star 1-0 Grenoble, Metz 1-2 Reims. (14/12) : **FCSM 0-0 Montpellier**.
 > Coupe de France : 8e tour passé à Saint-Dié Kellermann (R1) le 29/11 (0-0, **3-1 aux tirs au but**). 32es de finale : **Paris FC (L1) - FCSM, dimanche 20/12/2026 à 14h45**.
-> Sources : LFP / ligue1.com (classement et résultats J14) + FC Sochaux officiel (feuille de match Dijon-Sochaux : arbitre Thomas Vincent, cartons N'Gatta 37' et Vitelli 86') + ici.fr / L'Est Républicain / beIN SPORTS, vérifié 2026-12-04 23h.
+> Sources : LFP / Foot National (classement et résultats) + ici.fr (compte rendu FCSM-Montpellier : 13 500 spectateurs, penalty non sifflé, déclarations Hognon) + L'Équipe / Le Figaro / beIN SPORTS, vérifié 2026-12-18.
 
 ### 📊 Derniers résultats FCSM
 
 | J | Date | Match | Score | Buteurs |
 |---|------|-------|-------|---------|
-| 11 | 02/11/2026 | Reims - FCSM | 2-0 | Soumano 5', Y. Fofana 10' |
 | 12 | 06/11/2026 | Nancy - FCSM | 1-0 | Fdaouch 74' (Nancy à 10 dès la 35e) |
 | 13 | 23/11/2026 | FCSM - Dunkerque | 2-3 | Deedson 6', Demoncy 85' (sp) // Nadé 40', 56', Ayari 58' |
 | 14 | 04/12/2026 | Dijon - FCSM | 0-0 | Aucun but (jaunes : N'Gatta 37', Vitelli 86') |
+| 15 | 14/12/2026 | FCSM - Montpellier | 0-0 | Aucun but (13 500 spect.) |
 
 ### ⚽ Buteurs FCSM en L2
 
@@ -296,10 +296,9 @@ uvicorn api.main:app --reload
 
 | J | Date | Domicile | Extérieur |
 |---|------|----------|-----------|
-| 15 | 14/12/2026 | FCSM | Montpellier (lundi 14/12, 20h45) |
+| CdF 32es | 20/12/2026 | Paris FC (L1) | FCSM (14h45) |
 | 16 | 02/01/2027 | Grenoble | FCSM |
 | 17 | 15/01/2027 | FCSM | Rodez |
-| CdF 32es | 20/12/2026 | Paris FC (L1) | FCSM (14h45) |
 
 
 ➡️ Détail complet : `data/ligue2/2026-2027/`
