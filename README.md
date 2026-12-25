@@ -11,7 +11,7 @@ API REST (FastAPI) + CLI (Typer/Rich) + Dashboard web (Chart.js).
 | Saison | Compétition | Statut | Dossier de données |
 |--------|-------------|--------|--------------------|
 | 2025-2026 | Championnat National | ✅ terminée (FCSM promu L2) | `data/national/2025-2026/` |
-| 2026-2027 | Ligue 2 BKT | 🟡 en cours (J15 terminée — FCSM 15e à la trêve) | `data/ligue2/2026-2027/` |
+| 2026-2027 | Ligue 2 BKT | 🟡 en cours (J15 terminée — FCSM 15e à la trêve ; 16es de CdF le 10/01/2027) | `data/ligue2/2026-2027/` |
 
 ---
 
@@ -237,7 +237,7 @@ uvicorn api.main:app --reload
 
 ## 🟡 Saison 2026-2027 — Ligue 2 BKT (en cours)
 
-> **Snapshot au 14/12/2026 (J15 terminée)** — trêve hivernale, reprise le 02/01/2027.
+> **Snapshot au 25/12/2026 (J15 terminée)** — trêve hivernale, reprise le 02/01/2027. Coupe de France : 32es gagnés 3-2 au Paris FC (L1) le 20/12, 16es à Saint-Pryvé Saint-Hilaire (N1) le 10/01/2027.
 > FCSM **15e (13 pts, 2V-7N-6D, 10-18)** — **hors de la zone rouge** : 0-0 contre Montpellier à Bonal le 14/12, à égalité de points avec Laval (16e) mais devant à la différence de buts.
 > Leader : Saint-Étienne 33 pts, Nancy 30, Reims 27, Montpellier 26, Dunkerque 24.
 

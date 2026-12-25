@@ -6,20 +6,21 @@
   "manager": "Vincent Hognon",
   "stadium": "Stade Auguste-Bonal (Montbéliard, 20 005 places)",
   "season_start_date": "2026-08-08",
-  "snapshot_date": "2026-12-14",
+  "snapshot_date": "2026-12-25",
   "matchdays_played": 15,
   "fcsm_current_rank": 15,
   "fcsm_current_points": 13,
   "fcsm_record": "2V-7N-6D (10-18, -8)",
   "fcsm_form": "N-V-N-N-V-N-N-D-D-D-D-D-N-N",
   "key_facts": [
+    "Coupe de France, 32es de finale (20/12/2026) : Paris FC (L1) 2-3 FCSM. Mené 0-1 à la pause (Sinayoko 11e), Sochaux renverse le 3e de Ligue 1 grâce à Gomel et un doublé de Kapit Djoco, entré en jeu (deux buts en six minutes). Le FCSM est qualifié pour les 16es.",
+    "Coupe de France, 16es de finale : Saint-Pryvé Saint-Hilaire FC (N1) - FCSM, dimanche 10 janvier 2027 à 15h00 au Stade du Grand-Clos (Loiret).",
     "Le FCSM passe la trêve à la 15e place avec 13 pts (2V-7N-6D, 10-18, -8) : hors de la zone rouge, à égalité de points avec Laval (16e, -10) mais devant grâce à la différence de buts. Clermont (17e, 12 pts) et Grenoble (18e, 11 pts) sont relégables.",
     "J15 : FCSM 0-0 Montpellier le lundi 14/12 à Bonal, 13 500 spectateurs — clean sheet et penalty flagrant non sifflé sur une main montpelliéraine (coup-franc de Youssouf), transversale de Deedson, plusieurs arrêts de Mehdi Jeannin. Arthur Vitelli capitaine : « Comme à Dijon, on a été solides en défense ».",
     "Onze matches de championnat sans victoire depuis le 1-0 contre Nantes le 12/09 (J6) : deux nuls de suite (Dijon 0-0, Montpellier 0-0) et toujours 10 buts marqués en 15 matches (18e attaque). Vincent Hognon parle d'un « chantier offensif important » et ironise sur un attaquant au mercato.",
     "J15 (11/12) : Boulogne 3-2 Rodez, Guingamp 0-1 Dijon, Laval 2-4 Dunkerque, Nancy 1-1 Clermont, Nantes 2-2 Annecy. J15 (12/12) : Pau 3-3 Saint-Étienne, Red Star 1-0 Grenoble (Ikanga 90+5), Metz 1-2 Reims (El Kachati 90e).",
     "Classement à la trêve : Saint-Étienne 33 pts, Nancy 30, Reims 27, Montpellier 26, Dunkerque 24, Metz 23, Red Star 23, Dijon 22, Pau 21, Annecy 21.",
     "Benjamin Gomel reste meilleur buteur du club (3 buts) ; Deedson Louicius 2, puis cinq joueurs à 1. Aucun but sochalien depuis la J13 (2-3 vs Dunkerque).",
-    "Coupe de France : 32es de finale, Paris FC (L1) - FCSM, dimanche 20/12/2026 à 14h45 (8e tour passé à Saint-Dié Kellermann, 0-0, 3-1 aux t.a.b. le 29/11).",
     "Objectif saison : maintien. La reprise en janvier à Grenoble (J16 le 02/01/2027) puis la réception de Rodez (J17) lancent deux matches contre des adversaires directs pour le maintien."
   ],
   "scoring_leaders_fcsm_l2": [
@@ -62,11 +63,11 @@
   "upcoming_matches": [
     {
       "matchday": null,
-      "date": "2026-12-20",
-      "opponent": "Paris FC",
+      "date": "2027-01-10",
+      "opponent": "Saint-Pryvé Saint-Hilaire FC",
       "venue": "extérieur",
-      "stadium": "Stade Charléty",
-      "note": "Coupe de France, 32es de finale, 14h45"
+      "stadium": "Stade du Grand-Clos (Loiret)",
+      "note": "Coupe de France, 16es de finale, 15h00 — club de National 1"
     },
     {
       "matchday": 16,
@@ -92,7 +93,7 @@
       "stadium": "Stade de la Libération"
     }
   ],
-  "season_horizon": "Saison 2026-2027 en cours (34 journées, fin prévue 22/05/2027). Trêve hivernale après la J15 (terminée le 14/12/2026), reprise le 02/01/2027 à Grenoble. FCSM 15e à la trêve, vise le maintien.",
+  "season_horizon": "Saison 2026-2027 en cours (34 journées, fin prévue 22/05/2027). Trêve hivernale après la J15 (terminée le 14/12/2026), reprise le 02/01/2027 à Grenoble. FCSM 15e à la trêve (13 pts), vise le maintien. En Coupe de France, le FCSM est en 16es de finale à Saint-Pryvé Saint-Hilaire (N1) le 10/01/2027 après avoir éliminé le Paris FC (L1, 3-2).",
   "broadcasting": "Tous les matchs diffusés sur beIN SPORTS jusqu'en 2029.",
   "format": "18 clubs, 34 journées, matches aller-retour. Top 2 = promotion directe en Ligue 1. Places 3-5 = playoffs d'accession. Places 17-18 = relégation directe en Ligue 3 (National). Place 16 = barrage contre 3e de Ligue 3.",
   "promotion_relegation_2026_27": {
@@ -113,5 +114,11 @@
       "Le Mans"
     ]
   },
-  "source": "Foot National / LFP (classement et résultats Ligue 2) + ici.fr (compte rendu FCSM-Montpellier du 14/12/2026 : 13 500 spectateurs, déclarations Hognon et Vitelli) + L'Équipe / Le Figaro / beIN SPORTS (J15) + FC Sochaux-Montbéliard (programme, 32es de Coupe de France) — vérifié le 18/12/2026"
+  "source": "Foot National / LFP (classement et résultats Ligue 2) + ici.fr (compte rendu FCSM-Montpellier du 14/12/2026 : 13 500 spectateurs, déclarations Hognon et Vitelli) + L'Équipe / Le Figaro / beIN SPORTS (J15) + FC Sochaux-Montbéliard (programme, 32es de Coupe de France) — vérifié le 18/12/2026 + fcsochaux.fr (32e de Coupe de France Paris FC-FCSM du 20/12/2026, tirage des 16es à Saint-Pryvé Saint-Hilaire) — vérifié le 25/12/2026",
+  "coupe_de_france": {
+    "parcours": "8e tour : 3-1 aux t.a.b. après 0-0 à Saint-Dié Kellermann (29/11/2026) ; 32es : Paris FC (L1) 2-3 FCSM (20/12/2026, Stade Jean-Bouin/Charléty) ; 16es : Saint-Pryvé Saint-Hilaire FC (N1) - FCSM, dimanche 10/01/2027 à 15h00, Stade du Grand-Clos (Loiret)",
+    "32e_resultat": "Paris FC 2-3 FCSM (20/12/2026, 14h45) — Sinayoko 11e pour Paris FC ; Gomel (égalisation au retour des vestiaires), puis doublé de Kapit Djoco (entré en jeu, deux buts en six minutes dont une frappe de loin) ; réduction du score parisienne en fin de match. FCSM mené 0-1 à la pause, s'impose 3-2 et se qualifie.",
+    "16e": "Saint-Pryvé Saint-Hilaire FC - FCSM, dimanche 10 janvier 2027, 15h00, Stade du Grand-Clos (Saint-Pryvé-Saint-Mesmin, Loiret)",
+    "source": "fcsochaux.fr (articles du 20 et 21/12/2026 : « Le FCSM renverse le Paris FC », « Un déplacement dans le Loiret pour les 16es ») + FFF / tirages 16es — vérifié le 25/12/2026"
+  }
 }

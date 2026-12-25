@@ -3,8 +3,8 @@
   "competition": "Ligue 2 BKT",
   "matchdays_played": 15,
   "matchday_in_progress": null,
-  "status": "J15 terminée le 14/12/2026 — trêve hivernale, reprise le 02/01/2027 (J16)",
-  "last_update": "2026-12-14",
+  "status": "J15 terminée le 14/12/2026 — trêve hivernale, reprise le 02/01/2027 (J16). Entre-temps : 32e de Coupe de France gagné 3-2 au Paris FC (L1) le 20/12/2026.",
+  "last_update": "2026-12-25",
   "fcsm_j7_result": "Laval 1-1 FCSM (18/09/2026, Baghdadi 79' ; Sanna 83')",
   "fcsm_j8_result": "FCSM 1-1 Boulogne (09/10/2026, Gomel 8' ; Hbouch 75')",
   "fcsm_j9_played": true,
@@ -14,7 +14,7 @@
   "fcsm_j11_result": "Reims 2-0 FCSM (02/11/2026, Stade Auguste-Delaune — Soumano 5', Yaya Fofana 10' ; match reporté du 31/10 à la demande de la préfecture de la Marne)",
   "fcsm_j12_result": "Nancy 1-0 FCSM (06/11/2026, Stade Marcel-Picot — Fdaouch 74' ; Nancy réduit à 10 dès la 35e après l'exclusion de Tacafred ; 13 137 spectateurs, arbitre T. Leprodhomme)",
   "source": "Foot National / LFP (classement et résultats Ligue 2) + ici.fr (compte rendu FCSM-Montpellier du 14/12, classement FCSM 15e) + L'Équipe / Le Figaro / beIN SPORTS (J15) — relevé le 18/12/2026 ; résultats J15 recoupés avec befoot.net (Metz 1-2 Reims), ruedesjoueurs.com (Red Star 1-0 Grenoble), ici.fr (Pau 3-3 ASSE)",
-  "note": "J15 complète : le FCSM a tenu le 0-0 devant Montpellier le lundi 14/12 à Bonal (13 500 spectateurs) et passe la trêve à la 15e place avec 13 pts (2V-7N-6D, 10-18, -8), à égalité de points avec Laval (16e, -10) mais devant grâce à la différence de buts : Sochaux n'est plus barragiste. Clermont (17e, 12 pts) et Grenoble (18e, 11 pts) sont relégables. Autres matches de la J15 : Boulogne 3-2 Rodez, Guingamp 0-1 Dijon, Laval 2-4 Dunkerque, Nancy 1-1 Clermont, Nantes 2-2 Annecy (11/12) ; Pau 3-3 Saint-Étienne, Red Star 1-0 Grenoble (Ikanga 90+5), Metz 1-2 Reims (El Kachati 90e) le 12/12. Saint-Étienne 33 pts, Nancy 30, Reims 27, Montpellier 26, Dunkerque 24. Le FCSM n'a toujours pas gagné depuis le 12/09 (1-0 vs Nantes, J6), soit 11 matches sans victoire, et n'a marqué que 10 buts en 15 matches (18e attaque). Prochain rendez-vous : 32es de Coupe de France à Paris FC (L1) le dimanche 20/12 à 14h45, puis reprise du championnat le 02/01/2027 à Grenoble (J16).",
+  "note": "J15 complète : le FCSM a tenu le 0-0 devant Montpellier le lundi 14/12 à Bonal (13 500 spectateurs) et passe la trêve à la 15e place avec 13 pts (2V-7N-6D, 10-18, -8), à égalité de points avec Laval (16e, -10) mais devant grâce à la différence de buts : Sochaux n'est plus barragiste. Clermont (17e, 12 pts) et Grenoble (18e, 11 pts) sont relégables. Autres matches de la J15 : Boulogne 3-2 Rodez, Guingamp 0-1 Dijon, Laval 2-4 Dunkerque, Nancy 1-1 Clermont, Nantes 2-2 Annecy (11/12) ; Pau 3-3 Saint-Étienne, Red Star 1-0 Grenoble (Ikanga 90+5), Metz 1-2 Reims (El Kachati 90e) le 12/12. Saint-Étienne 33 pts, Nancy 30, Reims 27, Montpellier 26, Dunkerque 24. Le FCSM n'a toujours pas gagné depuis le 12/09 (1-0 vs Nantes, J6), soit 11 matches sans victoire, et n'a marqué que 10 buts en 15 matches (18e attaque). Prochain rendez-vous : 32es de Coupe de France à Paris FC (L1) le dimanche 20/12 à 14h45, puis reprise du championnat le 02/01/2027 à Grenoble (J16). | 20/12/2026 : 32e de Coupe de France, Paris FC (L1) 2-3 FCSM — Gomel égalise au retour des vestiaires, Djoco (entré en jeu) inscrit un doublé en six minutes, Paris FC réduit en fin de match. Qualification en 16es de finale, à Saint-Pryvé Saint-Hilaire (N1) le dimanche 10/01/2027 à 15h00.",
   "standings": [
     {
       "rank": 1,
@@ -293,7 +293,7 @@
       "V (Nantes 1-0)",
       "N (Pau 1-1)"
     ],
-    "next_match": "32es de Coupe de France : Paris FC (L1) - FCSM, dimanche 20/12/2026 14h45, Stade Charléty — puis J16 : Grenoble - FCSM, samedi 02/01/2027"
+    "next_match": "16es de Coupe de France : Saint-Pryvé Saint-Hilaire (N1) - FCSM, dimanche 10/01/2027 15h00, Stade du Grand-Clos (Loiret) — puis J16 : Grenoble - FCSM, samedi 02/01/2027"
   },
   "fcsm_j13_result": "FCSM 2-3 Dunkerque (23/11/2026, Stade Auguste-Bonal — FCSM: Deedson Louicius 6', Demoncy 85' sur penalty ; Dunkerque: Arthylio Nadé 40' et 56', Khalil Ayari 58')",
   "fcsm_j13_played": true,
@@ -301,5 +301,7 @@
   "fcsm_j14_result": "Dijon 0-0 FCSM (04/12/2026, Stade Gaston-Gérard, arbitre Thomas Vincent — 0-0, aucun but ; cartons jaunes FCSM : N'Gatta 37', Vitelli 86')",
   "fcsm_j15_fixture": "J16 : Grenoble - FCSM, samedi 02/01/2027 (reprise après la trêve)",
   "fcsm_j15_played": true,
-  "fcsm_j15_result": "FCSM 0-0 Montpellier (14/12/2026, Stade Auguste-Bonal, 13 500 spectateurs — 0-0, aucun but ; penalty flagrant non sifflé sur une main montpelliéraine sur coup-franc de Youssouf ; Deedson touche la transversale ; Mehdi Jeannin décisif)"
+  "fcsm_j15_result": "FCSM 0-0 Montpellier (14/12/2026, Stade Auguste-Bonal, 13 500 spectateurs — 0-0, aucun but ; penalty flagrant non sifflé sur une main montpelliéraine sur coup-franc de Youssouf ; Deedson touche la transversale ; Mehdi Jeannin décisif)",
+  "fcsm_coupe_de_france_32e_result": "Paris FC 2-3 FCSM (20/12/2026, 32e de finale) — Sinayoko 11e ; Gomel, Djoco x2 (entré en jeu)",
+  "fcsm_coupe_de_france_16e_fixture": "16e de finale : Saint-Pryvé Saint-Hilaire FC (N1) - FCSM, dimanche 10/01/2027, 15h00, Stade du Grand-Clos (Loiret)"
 }
